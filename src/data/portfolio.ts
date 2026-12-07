@@ -49,13 +49,12 @@ export const PROJECT_FILTER_EVENT = 'portfolio:project-filter';
 export const CONTACT_SUBJECT_EVENT = 'portfolio:contact-subject';
 
 export type ProjectCategory =
-  | 'Enterprise systems'
   | 'Products'
   | 'Applied AI'
   | 'Open source'
   | 'Automation';
 
-export type ProjectTier = 'featured' | 'more' | 'enterprise';
+export type ProjectTier = 'featured' | 'more' ;
 export type ProjectStatus =
   | 'live'
   | 'in-development'
@@ -91,8 +90,7 @@ export type ProjectFilter =
   | 'Products'
   | 'Automation'
   | 'Applied AI'
-  | 'Open source'
-  | 'Enterprise';
+  | 'Open source';
 
 export const PROJECT_FILTERS: readonly { value: ProjectFilter; label: string }[] = [
   { value: 'featured', label: 'Featured' },
@@ -101,7 +99,6 @@ export const PROJECT_FILTERS: readonly { value: ProjectFilter; label: string }[]
   { value: 'Automation', label: 'Automation' },
   { value: 'Applied AI', label: 'Applied AI' },
   { value: 'Open source', label: 'Open source' },
-  { value: 'Enterprise', label: 'Enterprise' },
 ];
 
 export const projects: readonly Project[] = [
@@ -177,7 +174,7 @@ export const projects: readonly Project[] = [
     organization: 'Neomoti Tech Solutions',
     categories: ['Products'],
     tier: 'featured',
-    status: 'status-unconfirmed',
+    status: 'live',
     summary:
       'Tech employment discovery platform organizing job opportunities across Ethiopia. Built with Neomoti Tech Solutions, the startup I co-founded.',
     clientValue:
@@ -287,64 +284,6 @@ export const projects: readonly Project[] = [
       'Worked across Linux, LVM, shell scripting, Active Directory Services, LDAP, and SSH.',
     ],
     tags: ['Python', 'Linux', 'LVM', 'Shell Scripting', 'ADS', 'LDAP', 'SSH'],
-    links: [],
-  },
-  {
-    id: 'cost-saving-control',
-    title: 'Cost Saving Planning & Achievement Control',
-    role: 'Lead Frontend Developer',
-    organization: 'Ethiopian Airlines',
-    categories: ['Enterprise systems'],
-    tier: 'enterprise',
-    status: 'internal-production',
-    summary:
-      'Financial control system for tracking and reconciling cost-reduction targets across operational divisions.',
-    clientValue:
-      'A finance control platform for tracking cost-reduction targets across divisions in a production enterprise environment.',
-    bullets: [
-      'Architected data-intensive interfaces, dynamic calculation grids, and reporting views.',
-      'Connected Next.js and TypeScript client workflows to .NET services and SAP ABAP.',
-      'Simplified cross-departmental auditing and reduced friction in data entry.',
-    ],
-    tags: ['Next.js', 'TypeScript', 'Tailwind CSS', '.NET Core', 'SAP Integration'],
-    links: [],
-  },
-  {
-    id: 'enterprise-financial-pipelines',
-    title: 'Enterprise Integration & Financial Pipelines',
-    role: 'Senior Developer',
-    organization: 'Ethiopian Airlines & partner entities, including Ethiopian Electric Power',
-    categories: ['Enterprise systems'],
-    tier: 'enterprise',
-    status: 'internal-production',
-    summary:
-      'Asynchronous SAP, middleware, and financial-data pipelines spanning enterprise systems.',
-    clientValue: 'Reliable SAP-to-.NET data pipelines for HR and finance data.',
-    bullets: [
-      'Delivered SAP ECC ALV reports, ABAP function modules, and BAPI integration points.',
-      'Built a .NET worker to synchronize employee records across systems continuously.',
-      'Automated scheduled SFTP ingestion and normalization of daily currency-exchange feeds.',
-    ],
-    tags: ['SAP ABAP', 'ECC 6.0', 'MuleSoft', 'C#', '.NET Core', 'SFTP'],
-    links: [],
-  },
-  {
-    id: 'simulator-training',
-    title: 'Simulator Training Management System',
-    role: 'Software Developer',
-    organization: 'Ethiopian Airlines',
-    categories: ['Enterprise systems'],
-    tier: 'enterprise',
-    status: 'internal-production',
-    summary:
-      'Enterprise platform coordinating flight-crew and pilot simulator training from scheduling through certification.',
-    clientValue: 'Scheduling and certification workflows for pilot simulator training.',
-    bullets: [
-      'Built training workflows and scheduling automation for simulator operations.',
-      'Balanced cockpit availability, instructor rosters, and pilot certification requirements.',
-      'Protected end-to-end data integrity for flight-operations audit compliance.',
-    ],
-    tags: ['Python', 'Next.js', 'TypeScript', '.NET Core', 'Enterprise Databases'],
     links: [],
   },
 ];

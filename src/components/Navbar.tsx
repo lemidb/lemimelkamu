@@ -1,6 +1,6 @@
 import React, { useState, useEffect } from 'react';
 import { cn } from '@/lib/utils';
-import { Menu, X } from 'lucide-react';
+import { Menu, MessageCircleCode, X } from 'lucide-react';
 
 const navItems = [
   { name: 'Home',       href: '#home' },
@@ -86,7 +86,7 @@ const Navbar = () => {
             href="#contact"
             className="ml-4 px-4 py-2 text-sm font-semibold rounded-lg bg-primary text-primary-foreground glow-btn transition-all duration-200 hover:opacity-90"
           >
-            Hire Me
+            <MessageCircleCode className="inline-block mr-2 -mt-1" size={16} /> Let's Talk
           </a>
         </div>
 
@@ -126,7 +126,7 @@ const Navbar = () => {
             onClick={() => setMobileOpen(false)}
             className="block mt-2 px-4 py-2.5 rounded-lg text-sm font-semibold text-center bg-primary text-primary-foreground"
           >
-            Hire Me
+            <MessageCircleCode className="inline-block mr-2 -mt-1" size={16} /> Let's Talk
           </a>
         </div>
       </div>
