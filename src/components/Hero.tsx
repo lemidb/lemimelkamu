@@ -214,13 +214,6 @@ const Hero = () => {
                 aria-hidden="true"
               />
             </div>
-
-            <div
-              className="absolute -top-4 -right-8 glass-card px-3 py-2 rounded-xl text-xs font-semibold animate-float"
-              style={{ animationDelay: '0s' }}
-            >
-              Shipped at Ethiopian Airlines
-            </div>
             <div
               className="absolute -bottom-2 -left-10 glass-card px-3 py-2 rounded-xl text-xs font-semibold animate-float"
               style={{ animationDelay: '2s' }}

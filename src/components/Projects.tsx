@@ -20,7 +20,6 @@ const statusLabels: Record<ProjectStatus, string> = {
 const matchesFilter = (project: Project, filter: ProjectFilter) => {
   if (filter === 'featured') return project.tier === 'featured';
   if (filter === 'all') return true;
-  if (filter === 'Enterprise') return project.categories.includes('Enterprise systems');
   return project.categories.includes(filter);
 };
 
@@ -74,20 +73,10 @@ const Projects = () => {
 
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
           {filteredProjects.map((project, index) => {
-            const startsEnterpriseLane =
-              project.tier === 'enterprise' &&
-              (index === 0 || filteredProjects[index - 1]?.tier !== 'enterprise');
+            
 
             return (
               <React.Fragment key={project.id}>
-                {startsEnterpriseLane && (
-                  <div className="md:col-span-2 lg:col-span-3 pt-4">
-                    <h3 className="text-lg font-bold text-foreground">Enterprise Work</h3>
-                    <p className="mt-1 text-sm text-muted-foreground">
-                      Enterprise Integration (SAP · MuleSoft · .NET) — available on request
-                    </p>
-                  </div>
-                )}
                 <article
                   className="glass-card p-6 group transition-all duration-300 hover:-translate-y-1 flex flex-col"
                   style={{ animationDelay: `${index * 80}ms` }}
